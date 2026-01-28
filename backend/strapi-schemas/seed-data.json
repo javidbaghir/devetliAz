@@ -1,0 +1,254 @@
+{
+  "packages": [
+    {
+      "name": "basic",
+      "price": 49,
+      "sortOrder": 1,
+      "isActive": true,
+      "hasMusic": false,
+      "hasGallery": true,
+      "maxGalleryImages": 5,
+      "hasRsvp": false,
+      "maxRsvpGuests": 0,
+      "hasCountdown": true,
+      "hasLoveStory": false,
+      "hasGuestbook": false,
+      "hasCustomColors": false,
+      "hasCustomDomain": false,
+      "hasAnalytics": false,
+      "validityDays": 30
+    },
+    {
+      "name": "premium",
+      "price": 99,
+      "sortOrder": 2,
+      "isActive": true,
+      "hasMusic": true,
+      "hasGallery": true,
+      "maxGalleryImages": 20,
+      "hasRsvp": true,
+      "maxRsvpGuests": 100,
+      "hasCountdown": true,
+      "hasLoveStory": true,
+      "hasGuestbook": false,
+      "hasCustomColors": true,
+      "hasCustomDomain": false,
+      "hasAnalytics": true,
+      "validityDays": 90
+    },
+    {
+      "name": "luxury",
+      "price": 199,
+      "sortOrder": 3,
+      "isActive": true,
+      "hasMusic": true,
+      "hasGallery": true,
+      "maxGalleryImages": 50,
+      "hasRsvp": true,
+      "maxRsvpGuests": 500,
+      "hasCountdown": true,
+      "hasLoveStory": true,
+      "hasGuestbook": true,
+      "hasCustomColors": true,
+      "hasCustomDomain": true,
+      "hasAnalytics": true,
+      "validityDays": 365
+    }
+  ],
+  "demos": {
+    "az": [
+      {
+        "slug": "klassik-romantika",
+        "title": "Klassik Romantika",
+        "description": "Zarif qizil va krem ranglarda klassik toy davətnaməsi",
+        "brideFirstName": "Leyla",
+        "groomFirstName": "Tural",
+        "weddingDate": "2025-06-15",
+        "venueName": "Four Seasons Baki",
+        "template": "classic",
+        "primaryColor": "#D4A843",
+        "sortOrder": 1,
+        "isActive": true
+      },
+      {
+        "slug": "muasir-minimalist",
+        "title": "Muasir Minimalist",
+        "description": "Sade ve zerif muasir dizayn",
+        "brideFirstName": "Nigar",
+        "groomFirstName": "Elvin",
+        "weddingDate": "2025-07-20",
+        "venueName": "JW Marriott Abseron",
+        "template": "minimalist",
+        "primaryColor": "#1F2937",
+        "sortOrder": 2,
+        "isActive": true
+      },
+      {
+        "slug": "luks-zeriflik",
+        "title": "Luks Zeriflik",
+        "description": "Mohtesem ve luks toy davətnaməsi",
+        "brideFirstName": "Aysel",
+        "groomFirstName": "Murad",
+        "weddingDate": "2025-08-10",
+        "venueName": "Fairmont Baki",
+        "template": "elegant",
+        "primaryColor": "#1C1917",
+        "sortOrder": 3,
+        "isActive": true
+      }
+    ],
+    "en": [
+      {
+        "slug": "klassik-romantika",
+        "title": "Classic Romance",
+        "description": "Classic wedding invitation in elegant gold and cream colors",
+        "brideFirstName": "Leyla",
+        "groomFirstName": "Tural",
+        "weddingDate": "2025-06-15",
+        "venueName": "Four Seasons Baku",
+        "template": "classic",
+        "primaryColor": "#D4A843",
+        "sortOrder": 1,
+        "isActive": true
+      },
+      {
+        "slug": "muasir-minimalist",
+        "title": "Modern Minimalist",
+        "description": "Simple and elegant modern design",
+        "brideFirstName": "Nigar",
+        "groomFirstName": "Elvin",
+        "weddingDate": "2025-07-20",
+        "venueName": "JW Marriott Absheron",
+        "template": "minimalist",
+        "primaryColor": "#1F2937",
+        "sortOrder": 2,
+        "isActive": true
+      },
+      {
+        "slug": "luks-zeriflik",
+        "title": "Luxury Elegance",
+        "description": "Magnificent and luxurious wedding invitation",
+        "brideFirstName": "Aysel",
+        "groomFirstName": "Murad",
+        "weddingDate": "2025-08-10",
+        "venueName": "Fairmont Baku",
+        "template": "elegant",
+        "primaryColor": "#1C1917",
+        "sortOrder": 3,
+        "isActive": true
+      }
+    ],
+    "ru": [
+      {
+        "slug": "klassik-romantika",
+        "title": "Klassicheskaya Romantika",
+        "description": "Klassicheskoye svadebnoye priglasheniye v elegantnykh zolotykh i kremovykh tonakh",
+        "brideFirstName": "Leyla",
+        "groomFirstName": "Tural",
+        "weddingDate": "2025-06-15",
+        "venueName": "Four Seasons Baku",
+        "template": "classic",
+        "primaryColor": "#D4A843",
+        "sortOrder": 1,
+        "isActive": true
+      },
+      {
+        "slug": "muasir-minimalist",
+        "title": "Sovremennyy Minimalizm",
+        "description": "Prostoy i elegantnyy sovremennyy dizayn",
+        "brideFirstName": "Nigar",
+        "groomFirstName": "Elvin",
+        "weddingDate": "2025-07-20",
+        "venueName": "JW Marriott Absheron",
+        "template": "minimalist",
+        "primaryColor": "#1F2937",
+        "sortOrder": 2,
+        "isActive": true
+      },
+      {
+        "slug": "luks-zeriflik",
+        "title": "Roskoshnaya Elegantnost",
+        "description": "Velikolepnoye i roskoshnoye svadebnoye priglasheniye",
+        "brideFirstName": "Aysel",
+        "groomFirstName": "Murad",
+        "weddingDate": "2025-08-10",
+        "venueName": "Fairmont Baku",
+        "template": "elegant",
+        "primaryColor": "#1C1917",
+        "sortOrder": 3,
+        "isActive": true
+      }
+    ]
+  },
+  "faqs": {
+    "az": [
+      {
+        "question": "Rəqəmsal toy dəvətnaməsi nədir?",
+        "answer": "Rəqəmsal toy dəvətnaməsi, kağız dəvətnamələrin əvəzinə onlayn şəkildə paylaşıla bilən interaktiv veb səhifədir.",
+        "category": "general",
+        "sortOrder": 1,
+        "isActive": true
+      },
+      {
+        "question": "Dəvətnaməni necə paylaşa bilərəm?",
+        "answer": "Dəvətnaməniz hazır olduqda, sizə unikal bir link verilir. Bu linki WhatsApp, SMS, email vasitəsilə paylaşa bilərsiniz.",
+        "category": "general",
+        "sortOrder": 2,
+        "isActive": true
+      },
+      {
+        "question": "Ödəniş necə həyata keçirilir?",
+        "answer": "Bank kartı, bank köçürməsi və ya nağd ödəniş qəbul edirik.",
+        "category": "pricing",
+        "sortOrder": 1,
+        "isActive": true
+      }
+    ],
+    "en": [
+      {
+        "question": "What is a digital wedding invitation?",
+        "answer": "A digital wedding invitation is an interactive web page that can be shared online instead of paper invitations.",
+        "category": "general",
+        "sortOrder": 1,
+        "isActive": true
+      },
+      {
+        "question": "How can I share the invitation?",
+        "answer": "When your invitation is ready, you will receive a unique link. You can share this link via WhatsApp, SMS, or email.",
+        "category": "general",
+        "sortOrder": 2,
+        "isActive": true
+      },
+      {
+        "question": "How is the payment made?",
+        "answer": "We accept bank cards, bank transfers, or cash payments.",
+        "category": "pricing",
+        "sortOrder": 1,
+        "isActive": true
+      }
+    ],
+    "ru": [
+      {
+        "question": "Chto takoye tsifrovoye svadebnoye priglasheniye?",
+        "answer": "Tsifrovoye svadebnoye priglasheniye - eto interaktivnaya veb-stranitsa, kotoroy mozhno podelitsya onlayn.",
+        "category": "general",
+        "sortOrder": 1,
+        "isActive": true
+      },
+      {
+        "question": "Kak ya mogu podelitsya priglasheniyem?",
+        "answer": "Kogda vashe priglasheniye budet gotovo, vy poluchite unikalnuyu ssylku. Vy mozhete podelitsya yey cherez WhatsApp, SMS ili email.",
+        "category": "general",
+        "sortOrder": 2,
+        "isActive": true
+      },
+      {
+        "question": "Kak proizvoditsya oplata?",
+        "answer": "My prinimayem bankovskiye karty, bankovskiye perevody ili nalichnyye platezhi.",
+        "category": "pricing",
+        "sortOrder": 1,
+        "isActive": true
+      }
+    ]
+  }
+}

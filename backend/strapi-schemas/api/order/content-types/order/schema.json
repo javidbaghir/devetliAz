@@ -1,0 +1,129 @@
+{
+  "kind": "collectionType",
+  "collectionName": "orders",
+  "info": {
+    "singularName": "order",
+    "pluralName": "orders",
+    "displayName": "Order",
+    "description": "Customer orders for wedding invitation packages"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "orderNumber": {
+      "type": "uid",
+      "required": true
+    },
+    "customerFirstName": {
+      "type": "string",
+      "required": true
+    },
+    "customerLastName": {
+      "type": "string",
+      "required": true
+    },
+    "customerEmail": {
+      "type": "email",
+      "required": true
+    },
+    "customerPhone": {
+      "type": "string",
+      "required": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": ["pending", "paid", "processing", "completed", "cancelled", "refunded"],
+      "default": "pending",
+      "required": true
+    },
+    "paymentMethod": {
+      "type": "enumeration",
+      "enum": ["card", "bank_transfer", "cash"],
+      "required": true
+    },
+    "paymentStatus": {
+      "type": "enumeration",
+      "enum": ["pending", "completed", "failed", "refunded"],
+      "default": "pending",
+      "required": true
+    },
+    "amount": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "currency": {
+      "type": "enumeration",
+      "enum": ["AZN", "USD", "EUR"],
+      "default": "AZN",
+      "required": true
+    },
+    "notes": {
+      "type": "text"
+    },
+    "brideFirstName": {
+      "type": "string",
+      "required": true
+    },
+    "brideLastName": {
+      "type": "string",
+      "required": true
+    },
+    "groomFirstName": {
+      "type": "string",
+      "required": true
+    },
+    "groomLastName": {
+      "type": "string",
+      "required": true
+    },
+    "weddingDate": {
+      "type": "date",
+      "required": true
+    },
+    "weddingTime": {
+      "type": "time"
+    },
+    "venueName": {
+      "type": "string",
+      "required": true
+    },
+    "venueAddress": {
+      "type": "text"
+    },
+    "template": {
+      "type": "enumeration",
+      "enum": ["classic", "modern", "rustic", "elegant", "minimalist", "floral"],
+      "default": "classic",
+      "required": true
+    },
+    "primaryColor": {
+      "type": "string",
+      "default": "#D4A843",
+      "regex": "^#([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$"
+    },
+    "additionalInfo": {
+      "type": "richtext"
+    },
+    "package": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::package.package",
+      "inversedBy": "orders"
+    },
+    "wedding": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::wedding.wedding",
+      "mappedBy": "order"
+    },
+    "paidAt": {
+      "type": "datetime"
+    },
+    "completedAt": {
+      "type": "datetime"
+    }
+  }
+}

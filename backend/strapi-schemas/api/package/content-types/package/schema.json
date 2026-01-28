@@ -1,0 +1,117 @@
+{
+  "kind": "collectionType",
+  "collectionName": "packages",
+  "info": {
+    "singularName": "package",
+    "pluralName": "packages",
+    "displayName": "Package",
+    "description": "Pricing packages for wedding invitations"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "price": {
+      "type": "decimal",
+      "required": true,
+      "min": 0
+    },
+    "sortOrder": {
+      "type": "integer",
+      "required": true,
+      "default": 0
+    },
+    "isActive": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    },
+    "hasMusic": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "hasGallery": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    },
+    "maxGalleryImages": {
+      "type": "integer",
+      "default": 5,
+      "min": 0,
+      "required": true
+    },
+    "hasRsvp": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "maxRsvpGuests": {
+      "type": "integer",
+      "default": 0,
+      "min": 0,
+      "required": true
+    },
+    "hasCountdown": {
+      "type": "boolean",
+      "default": true,
+      "required": true
+    },
+    "hasLoveStory": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "hasGuestbook": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "hasCustomColors": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "hasCustomDomain": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "hasAnalytics": {
+      "type": "boolean",
+      "default": false,
+      "required": true
+    },
+    "validityDays": {
+      "type": "integer",
+      "required": true,
+      "default": 30,
+      "min": 1
+    },
+    "weddings": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::wedding.wedding",
+      "mappedBy": "package"
+    },
+    "demos": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::demo.demo",
+      "mappedBy": "package"
+    },
+    "orders": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::order.order",
+      "mappedBy": "package"
+    }
+  }
+}

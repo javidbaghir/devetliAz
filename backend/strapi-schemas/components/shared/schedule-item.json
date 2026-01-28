@@ -1,0 +1,24 @@
+{
+  "collectionName": "components_shared_schedule_items",
+  "info": {
+    "displayName": "Schedule Item",
+    "icon": "clock",
+    "description": "Wedding timeline/program item"
+  },
+  "options": {},
+  "attributes": {
+    "time": {
+      "type": "time",
+      "required": true
+    },
+    "title": {
+      "type": "string",
+      "required": true,
+      "maxLength": 100
+    },
+    "description": {
+      "type": "text",
+      "maxLength": 500
+    }
+  }
+}

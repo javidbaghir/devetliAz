@@ -1,0 +1,43 @@
+{
+  "collectionName": "components_shared_rsvp_responses",
+  "info": {
+    "displayName": "RSVP Response",
+    "icon": "envelope",
+    "description": "Guest RSVP response"
+  },
+  "options": {},
+  "attributes": {
+    "guestName": {
+      "type": "string",
+      "required": true
+    },
+    "guestEmail": {
+      "type": "email"
+    },
+    "guestPhone": {
+      "type": "string"
+    },
+    "attending": {
+      "type": "enumeration",
+      "enum": ["yes", "no", "maybe"],
+      "required": true,
+      "default": "yes"
+    },
+    "numberOfGuests": {
+      "type": "integer",
+      "required": true,
+      "default": 1,
+      "min": 1
+    },
+    "dietaryRestrictions": {
+      "type": "text"
+    },
+    "message": {
+      "type": "text"
+    },
+    "submittedAt": {
+      "type": "datetime",
+      "required": true
+    }
+  }
+}
